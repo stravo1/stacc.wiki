@@ -31,7 +31,7 @@ Although the app is made to be as intuitive as possible, nonetheless here's a de
 - Weekly: manage your weekly tasks/goals
 - Monthly: keep track of what goals you wanna acheive this month
 
-![lists](/screenshots/lists.png)
+![lists](lists.png)
 
 This categorization is provided so that you not only focus on the present tasks but also have a picture of the future you wanna create for yourself.
 
@@ -52,34 +52,34 @@ Click on the `+ Add Task` button at the bottom of the screen to open the form fo
 - Create subtasks. (optional)
 - You can also choose the color of your task. By default it's Green.
 - Click on Save.
-![add](/screenshots/add.png)
+![add](add.png)
 
 ### Edit tasks
 Click on the top-right icon to edit a task.
-![edit](/screenshots/edit.png)
+![edit](edit.png)
 
 ### Delete tasks
 Click on the trash-bin icon to delete a task. You'll be prompted with a dialog box to confirm your action.
-![delete](/screenshots/delete.png)
+![delete](delete.png)
 
 ### Complete tasks
 You can complete a task/goal in two ways:
 
 1. If you have created subtasks then completing all the subtasks will mark that specific task as complete.
-![complete](/screenshots/complete2.png)
+![complete](complete2.png)
 2. Another quick way to mark a task/goal as complete is to use the checkbox at the bottom-right corner of a task card. This marks all the subtasks(if provided any) as complete as well.
-![complete](/screenshots/complete1.png)
+![complete](complete1.png)
 
 
 ### Sync
 stacc uses the Google Drive API to keep all your tasks synced across all your devices. Turn on sync in Settings.  While loggin in please provide the permission to create and edit configuration files (necessary for enabling sync). Don't worry, **WE *DO NOT AND CAN NOT* ACCESS YOUR PERSONAL FILES IN ANY SCENARIO**.
 
-![login](/screenshots/login.jpeg)  
+![login](login.jpeg)  
 
 All your tasks are automatically synced each time you start the app. However if you want to manually sync you tasks click on the upload button on the top-right corner of the app header. Please do not close the app until the sync is comlplete (you'll be notified when the sync is complete).
   
 
-![upload](/screenshots/upload.png)
+![upload](upload.png)
 
 
 ### Autotrash
