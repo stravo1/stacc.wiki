@@ -21,14 +21,14 @@ Although the app is made to be as intuitive as possible, nonetheless here's a de
 
 This categorization is provided so that you not only focus on the present tasks but also have a picture of the future you wanna create for yourself.
 
-Keep a somewhat large goal to acheive in a month (such as learning webdev basics 👍). Break that large goal into smaller acheivable parts:  
-
-Week1: learn HTML   
-Week2: learn CSS  
-Week3: learn JavaScript  
-Week4: start with a JS Framework
-
-and then create **specific** daily tasks according to the weekly targets (such as learn about Forms in HTML or learn about Flexbox, etc.)
+> Keep a somewhat large goal to acheive in a month (such as learning webdev basics 👍). Break that large goal into smaller acheivable parts:  
+> 
+> Week1: learn HTML   
+> Week2: learn CSS  
+> Week3: learn JavaScript  
+> Week4: start with a JS Framework
+>
+> and then create **specific** daily tasks according to the weekly targets (such as learn about Forms in HTML or learn about Flexbox, etc.)
 
 ### Add tasks
 Click on the `+ Add Task` button at the bottom of the screen to open the form for adding tasks and then:
